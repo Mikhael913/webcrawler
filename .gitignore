@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Generated reports
+report.json
+link_graph.png
+reports/
+
+# Environment variables (real secrets — never commit)
+.env
+.env.*
+!.env.example
+
+# Docker overrides (usually contains local secrets)
+docker-compose.override.yml
+
+# Docker image artifacts
+*.tar
+*.tar.gz
+*.tgz

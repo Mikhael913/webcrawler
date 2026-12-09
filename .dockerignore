@@ -1,0 +1,42 @@
+# .dockerignore — controls what goes into the Docker build context
+
+# ── Secrets — absolute exclusion ──
+.env
+.env.*
+!.env.example
+
+# ── Git / IDE metadata ──
+.git/
+.gitignore
+.github/
+.vscode/
+.idea/
+
+# ── Python caches ──
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# ── Local venv (container builds its own) ──
+.venv/
+venv/
+
+# ── Generated artifacts ──
+report.json
+link_graph.png
+reports/
+*.log
+
+# ── Docker files (consumed by BuildKit, not by COPY) ──
+Dockerfile
+.dockerignore
+docker-compose*.yml
+
+# ── Tests / docs (not needed at runtime) ──
+test_*.py
+README.md
+
+# ── OS noise ──
+.DS_Store
+Thumbs.db
